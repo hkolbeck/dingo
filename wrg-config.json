@@ -1,17 +1,12 @@
 {
   "site": {
-    "title": "Web Replay Gen Example"
+    "title": "Dingo"
   },
   "archives": [
     {
       "name": "Example",
-      "url": "https://replayweb.page/docs/assets/example.wacz",
+      "url": "https://github.com/hkolbeck/dingo/blob/main/FeedTheDingo.webarchive",
       "description": "ReplayWeb.Page web archive example"
-    },
-    {
-      "name": "Twitter",
-      "url": "s3://webrecorder-builds/warcs/netpreserve-twitter.warc",
-      "description": "Netpreserve Twitter web archive example"
     }
   ]
 }
